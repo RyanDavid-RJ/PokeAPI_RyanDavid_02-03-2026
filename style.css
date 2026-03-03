@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('https://i.pinimg.com/736x/34/81/af/3481af3e44269a6c702729c5e54f5bab.jpg') no-repeat center center/cover; /* Adiciona um filtro para melhorar a legibilidade do texto */
+}
+
+.card {
+    background-color: #FFCB05; 
+    border: 4px solid #2A75BB; 
+    border-radius: 20px;
+    padding: 30px;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 28px;
+    color: #111;
+}
+
+h2 {
+    font-size: 16px;
+    font-weight: 400;
+    margin: 5px 0 15px 0;
+    color: #333;
+}
+
+img {
+    height: 80px; 
+    margin-bottom: 20px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 12px;
+    text-align: center;
+    outline: none;
+}
+
+button {
+    width: 98%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #ddd;
+}
+
+#attacks {
+    text-align: center;
+    width: 100%;
+    font-size: 12px;
+    color: #111;
+}
+
+#attacks p {
+    margin: 5px 0;
+}
+
+.hidden {
+    display: none;
+}
